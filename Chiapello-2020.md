@@ -9,6 +9,7 @@
 |   [Src Url](https://papyrus.bib.umontreal.ca/xmlui/handle/1866/23384)    |  [[Chiapello]] (2020)     |       |
 |       |       |       |
 
+
 ## Abstract
 
 Cette thèse se propose d’étudier la pratique créative des designers de jeux sous l’angle de la philosophie pragmatiste. 
