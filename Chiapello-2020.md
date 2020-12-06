@@ -6,7 +6,9 @@
 |       |       |       |
 |       |       |       |
 
-[[Chiapello]]Le pragmatisme comme épistémologie pour le design de jeux Enquête sur la créativité et le processus de design.  (Chiapello,2019)
+[[Chiapello]]
+
+Le pragmatisme comme épistémologie pour le design de jeux Enquête sur la créativité et le processus de design.  (Chiapello,2019)
 
 
 
