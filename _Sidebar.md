@@ -1,0 +1,8 @@
+* [[AktenArticle2011]]
+* [[ref2011081831]] (Generative Art and Intelligent UI) [[GA-Akten-2012]]
+* [[Edmonds-2000]] [[Boden-Edmonds-2009]] [[Edmonds-2002]]
+* [[AIConcept]]
+* [[AIProblematic]]
+----
+* [[Underlying-Structure-of-AI]]
+* [[ref2012031450-q]] What is a Style ? (see [[StyleExample]])
