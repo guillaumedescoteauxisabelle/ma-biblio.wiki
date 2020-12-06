@@ -6,7 +6,7 @@
 |       |       |       |
 |  ---  |  ---  |  ---  |
 |   [ZotWeb](http://zotero.org/users/180474/items/8E7GIXIJ)    | article-journal      |       |
-|   [Src Url](https://papyrus.bib.umontreal.ca/xmlui/handle/1866/23384)    |  [[Chiapello]]     |       |
+|   [Src Url](https://papyrus.bib.umontreal.ca/xmlui/handle/1866/23384)    |  [[Chiapello]] ([object Object])     |       |
 |       |       |       |
 
 Le pragmatisme comme épistémologie pour le design de jeux Enquête sur la créativité et le processus de design.  (Chiapello,2019)
