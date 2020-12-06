@@ -1,8 +1,3 @@
-### HashTagged 
-
-
-### Section carte de lecture polaire
-### Section annotation polaire
 PERCEPTION AND ARTISTIC STYLE
 
 
@@ -67,9 +62,4 @@ Baroque style
 ----
 
 ----
-
-
-
-### Section analyse structurée en grille (SAGrid)
-
 
