@@ -5,3 +5,5 @@
 * [[AIConcept]]
 * [[AIProblematic]]
 * [[Smith-Dean-2009]] (Métho cours 11 - Itérative recherche-création)
+* [[Poltronieri-et-Hanska-2019]] (Covering Style experimentation with old and new AI)
+
