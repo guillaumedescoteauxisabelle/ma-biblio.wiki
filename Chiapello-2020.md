@@ -10,7 +10,6 @@
 |       |       |       |
 
 ## Abstract
-```
 
 Cette thèse se propose d’étudier la pratique créative des designers de jeux sous l’angle de la philosophie pragmatiste. 
  
@@ -29,8 +28,9 @@ Nos résultats proposent une vision où le designer devient un enquêteur (au 
 Le modèle de l’enquête pragmatiste informe aussi le processus de la recherche, et le chercheur est à son tour un enquêteur qui examine une situation intellectuelle indéterminée. Notre recherche est ainsi une « enquête sur l’enquête ».  
 La philosophie pragmatiste est une voie épistémologique qui produit des connaissances sur la recherche, la pratique et l’enseignement, participant ainsi à la transformation et l’amélioration du monde.
 
-```
+----
 
+## Annotations
 
 Le pragmatisme comme épistémologie pour le design de jeux Enquête sur la créativité et le processus de design.  (Chiapello,2019)
 
