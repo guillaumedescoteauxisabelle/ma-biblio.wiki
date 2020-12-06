@@ -91,6 +91,7 @@ Dewey, J. (2003 [1929] ). The quest for certainty: A study of the relation of kn
 
 
 
+
 Schön,  D.  A.  (1954). Rationality  in  the  practical  decision  process.(Harvard  University, Cambridge, MA). 
 
   
@@ -117,6 +118,7 @@ Schön, D. A. (1988). Toward a marriage of artistry & applied science in the arc
 
 #biblio  
 [[Schon]] | [[ReflectivePracticeBiblio]] 
+
 
 
 
@@ -157,6 +159,7 @@ Schön, D. A. et Wiggins, G. (1992). Kinds of seeing in designing. Creativity an
 
 
 
+
 **Mots-clés** : design de jeux, épistémologie, pragmatisme, enquête, créativité, processus de design, enseignement du design, recherche-projet, praxéologie, abduction
 
   
@@ -189,6 +192,7 @@ Schön, D. A. et Wiggins, G. (1992). Kinds of seeing in designing. Creativity an
 
 
 
+
 3\. Expérimentation I
 
 
@@ -198,8 +202,10 @@ La transposition : c’est le moment où un concept ancien, étranger à la situ
 
 
 
+
 L’interprétation : C’est le fait de faire correspondre le nouveau concept avec l’ancien concept : quel aspect permet la transposition ?  
 [[MetaphoreGenerative]] 
+
 
 
 
@@ -208,8 +214,10 @@ La correction : Ce sont les ajustements faits pour que l’ancien concept c orre
 
 
 
+
 L’énonciation : lorsque le déplacement de concept a eu lieu et fonctionne, il est possible de le décrire  
 [[MetaphoreGenerative]] 
+
 
 
 
@@ -219,8 +227,10 @@ quatre étapes pour développer une métaphore :
 
 
 
+
 Le raisonnement métaphorique est donc plus qu’une libre association : il s’agit de transformer en profondeur notre vision du monde en procédant minutieuseme  
 [[MetaphoreGenerative]] 
+
 
 
 
@@ -234,6 +244,7 @@ Le raisonnement métaphorique est donc plus qu’une libre association : il s’
 
 
 
+
 Cela signifie également que la création est envisagée ici comme une opération effectuée dans le cadre de situations problématique
 
 
@@ -243,8 +254,10 @@ Cela signifie également que la création est envisagée ici comme une opératio
 
 
 
+
 L’abduction est le processus par lequel on forme une hypothèse explicative  
 [[Abduction.def]] 
+
 
 
 
@@ -253,13 +266,16 @@ L’abduction est le processus par lequel on forme une hypothèse explicative
 
 
 
+
  [...]   l’abduction permet de chercher une nouvelle théorie  
 [[Abduction]] 
 
 
 
+
 L’induction demande donc une hypothèse déjà formée, alors que l’abduction permet la formation de l’hypothèse  
 [[Abduction]] 
+
 
 
 
@@ -283,13 +299,16 @@ l'abduction et le processus d'enquête comme processus créatif
 
 
 
+
 Schön revient lui aussi sur la formation des idées [...] avec les concepts de « répertoire », de « voir-comme » ( seeing-as ) et de « métaphore générative ».  
 [[GenerativeMetaphor]] | [[Schon]] | [[ConceptRepertoire]] 
 
 
 
+
  [...] lors de l’étape de cadrage ou framing, le praticien va tenter de conserver l’unicité de la situation, et va inventer une nouvelle description [de la situation] [...]   Le praticien cherche à voir les éléments uniques de la situation. [...] le praticien fait appel à un ensemble d’images, de compréhensions, d’exemples ou même d’actions qu’il a utilisés ou vus par le passé.  
 [[CadrageReflexif]] | [[PratiqueReflexive]] 
+
 
 
 
@@ -312,6 +331,7 @@ Ainsi la logique déductive acquiert - elle un statut discipli naire privilégi�
 
 Il ne réduit pas la situation à une catégorie, à un énième « cas ». Le praticien cherche à voir les éléments uniques de la situation. Schön pose alors la question suivante : « How can an inquirer use what he already knows in a situation which he take to be unique? » (Schön, 1983, p.139). Schön propose le concept de « répertoire » : le pratici en fait appel à un ensemble d’images, de compréhension s , d’exemples ou même d’actions qu’il a utilisés ou vus par le passé  
 [[CreativeOrientation]] | [[EnjeuxDuCategorique]] 
+
 
 
 
