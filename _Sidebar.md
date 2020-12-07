@@ -1,3 +1,9 @@
+## News ##
+* [[JournalDeBord]]
+* [[MethodeRecherche]] ([[Motivation|MethodeRecherche.motivation]]
+-----------------
+### Common ###
+
 * [[figures]]
 * [[AktenArticle2011]]
 * [[ref2011081831]] (Generative Art and Intelligent UI) [[GA-Akten-2012]]
