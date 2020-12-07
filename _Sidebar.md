@@ -1,6 +1,6 @@
 ## News ##
-* [[JournalDeBord]]
-* [[MethodeRecherche]] ([[Motivation|MethodeRecherche.motivation]]
+* [[JournalDeBord]] ([[Motivation|JournalDeBord.motivation]])
+* [[MethodeRecherche]] ([[Motivation|MethodeRecherche.motivation]])
 -----------------
 ### Common ###
 
