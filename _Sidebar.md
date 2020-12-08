@@ -17,4 +17,5 @@
 ----
 # X #
 * [[x__twirl_Picasso__2012030027]]
+* [[x__training__2012081752]] (Choosen Picasso Style Transfer Modeling
 
