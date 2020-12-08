@@ -10,7 +10,7 @@
 |  ---  |  ---  |  ---  |  ---  |  ---  |
 |       |       |  ![](x__twirllite__Unsupervised-Segmentation__Picasso.jpg)     |   ![](x__twirllite__Unsupervised-Segmentation__Picasso__us_144s.jpg)    |       |
 |       |       |  Above: Seen as Picasso by the AI<br><br> Bellow: Segmentation of the original photographed painting    | Above: Segmented Style<br><br> Bellow: Original      |       |
-|       |       |    ![](x__twirllite__Unsupervised-Segmentation.jpg)     |    ![](content/jgi__acrypaint__twirllite.jpg)     |       |
+|       |       |    ![](x__twirllite__Unsupervised-Segmentation.jpg)     |    ![](jgi__acrypaint__twirllite.jpg)     |       |
 |       |       |       |       |       |
 |       |       |       |       |       |
 
