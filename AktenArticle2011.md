@@ -1,7 +1,7 @@
 
 * [Revue de l'IA en contexte Artistique](https://medium.com/machine-intelligence-report/machine-deep-learning-in-an-artistic-context-441f28774bcc)
 > Il suggère une revue complète faite par : [(Schmidhuber, 2015)](https://www-sciencedirect-com.sbiproxy.uqac.ca/science/article/pii/S0893608014002135)
-[FTag: Schmidhuber-2015](https://github.com/jgwill/www.fichiers/tree/master/_dictations/Schmidhuber-2015) ([Cache](https://jgwill.github.io/www.fichiers/Schmidhuber-2015.cache.html))  
+[FTag: Schmidhuber-2015](https://github.com/jgwill/www.fichiers/tree/master/_dictations/Schmidhuber-2015) ([Cache](https://jgwill.github.io/www.fichiers/Schmidhuber-2015.cache.html))  [(Schmidhuber, 2015)::Edit.Polar](https://app.getpolarized.io/doc/12jEzXFX8FTxXqsoVPKC6oWUEw7U6A9QcN1c5gao3XUt2PvqfW7)
 
 # Revue de... référé par Akten à évaluer
 
