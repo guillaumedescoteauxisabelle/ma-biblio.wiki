@@ -1,3 +1,4 @@
+* [[ref2012101646]] (Artificial Neural Training for real time style transfer)
 * [[ref2011271354]] [[Articles]] [[Taxonomy-GA]]
 * [[ref2011210911]] (Revue Oeuvre Gloomy Sunday)
 * [[ref2011081831]] (Generative Art and Intelligent UI)
