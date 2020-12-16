@@ -18,4 +18,6 @@
 # X #
 * [[x__twirl_Picasso__2012030027]]
 * [[x__training__2012081752]] (Choosen Picasso Style Transfer Modeling
-
+----
+# Annotating #
+*  [(Schmidhuber, 2015)](https://app.getpolarized.io/doc/12jEzXFX8FTxXqsoVPKC6oWUEw7U6A9QcN1c5gao3XUt2PvqfW7)
