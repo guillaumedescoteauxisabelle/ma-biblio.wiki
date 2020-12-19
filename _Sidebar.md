@@ -1,7 +1,9 @@
 ## News ##
+* [[ref20121858]] AI results data-view 
 * [[Meury-2020]] [[Biblio|Meury.biblio]]
 * [[JournalDeBord]] ([[Motivation|JournalDeBord.motivation]])
 * [[MethodeRecherche]] ([[Motivation|MethodeRecherche.motivation]])
+
 -----------------
 ### Common ###
 
