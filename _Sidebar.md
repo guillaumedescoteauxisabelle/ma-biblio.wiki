@@ -24,3 +24,6 @@
 ----
 # Annotating #
 *  [(Schmidhuber, 2015)](https://app.getpolarized.io/doc/12jEzXFX8FTxXqsoVPKC6oWUEw7U6A9QcN1c5gao3XUt2PvqfW7)
+----
+# Platform and Entities #
+* [[Cloudia]] @STCGoal VM for Inferencing and testing running in the cloud
