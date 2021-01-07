@@ -1,0 +1,1 @@
+# @STCGoal VM for Inferencing and testing running in the cloud
