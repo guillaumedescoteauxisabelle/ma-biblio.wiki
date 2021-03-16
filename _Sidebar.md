@@ -1,4 +1,5 @@
 ## News ##
+* [[VisualComposition]] ([[Block-2013]])
 * [[AgentDesign]] ([[ArticleAgent]]
 * [[ast-comparer-v03-v05-1k]]
 * [[ref2012280423]] [[ACI]] in [[II]] [[definir::agent]]
