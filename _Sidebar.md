@@ -1,4 +1,5 @@
 ## News ##
+* [[Previz2103]] (Annotations support)
 * [[VisualComposition]] ([[Block-2013]])
 * [[AgentDesign]] ([[ArticleAgent]]
 * [[ast-comparer-v03-v05-1k]]
